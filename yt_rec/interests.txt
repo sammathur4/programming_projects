@@ -1,0 +1,133 @@
+
+# Personal interests and content preferences
+# Format: topic | weight
+# Higher weight = stronger interest
+
+# --- UPSC and Indian competitive examinations ---
+upsc cse 2027 preparation strategy | 3
+sociology optional thinkers theories and concepts | 3
+sociology pyq analysis and answer writing | 3
+upsc mains gs1 gs2 gs3 gs4 | 3
+upsc essay writing philosophical and abstract topics | 3
+upsc prelims mcqs pyq analysis and revision | 3
+indian polity constitution supreme court governance | 3
+indian economy budget economic survey | 2
+indian history geography environment society | 2
+current affairs india international relations | 3
+editorial analysis the hindu indian express | 2
+government schemes reports committees indices | 2
+ras rpsc rajasthan history and current affairs | 1
+gate computer science preparation | 1
+banking regulatory exams rbi sidbi sebi | 1
+
+# --- Computer science and software engineering ---
+artificial intelligence machine learning llms | 3
+ai agents rag automation and applied ai engineering | 3
+python backend development django flask fastapi | 2
+system design distributed systems databases | 2
+software architecture engineering best practices | 2
+algorithms data structures computer science fundamentals | 2
+open source github developer tools | 2
+functional programming ocaml type systems | 1
+linux open source operating systems self hosting | 2
+web scraping data engineering automation | 2
+developer productivity opencode ai coding tools | 2
+faang software engineering career opportunities | 2
+
+# --- Intellectual curiosity and learning ---
+sociology philosophy political science | 2
+mathematics logic scientific thinking | 2
+science technology discoveries and inventions | 2
+psychology human behaviour decision making | 2
+history civilisation geopolitics | 2
+economics capitalism wealth inequality | 2
+how things work engineering explainers | 2
+learning new programming languages and paradigms | 2
+
+# --- Fitness and physical transformation ---
+weight loss fat loss body recomposition | 3
+calisthenics bodyweight strength training | 2
+gym hypertrophy progressive overload | 2
+running endurance 5k walking jump rope | 2
+indian high protein diet chicken eggs nutrition | 2
+fitness tracking habit tracking workout analytics | 2
+sleep recovery discipline physical performance | 1
+
+# --- Productivity and personal development ---
+deep work focus discipline consistency | 3
+personal knowledge management obsidian markdown | 2
+notion google sheets automation productivity | 2
+habit tracking streaks self improvement | 2
+goal setting long term planning vision boards | 2
+manifestation visualization affirmations | 1
+meditation spirituality hanuman chalisa | 1
+financial literacy investing wealth creation india | 2
+
+# --- Entertainment and media ---
+intelligent mystery crime investigation dramas | 2
+genius detectives psychological mysteries | 2
+science mathematics technology themed television | 2
+international netflix series english korean french spanish | 2
+uplifting coming of age career friendship slice of life | 2
+international cinema and television trends | 1
+
+# --- Content creation and professional presence ---
+linkedin technology content and personal branding | 2
+ai industry trends and tech news | 2
+backend engineering educational content | 1
+developer memes internet culture | 1
+building an audience through educational content | 1
+
+
+cryptography codebreaking intelligence history | 2
+neuroscience consciousness memory and cognition | 3
+chaos theory fractals complexity science | 3
+astrobiology extraterrestrial life fermi paradox | 2
+ancient civilisations archaeology lost cities | 2
+behavioural economics game theory | 3
+deep ocean exploration marine biology | 2
+futuristic architecture megaprojects urbanism | 2
+history of money trade and financial empires | 2
+
+# --- More UPSC and exam depth ---
+upsc interview personality test transcripts | 2
+sociology optional paper 1 paper 2 syllabus breakdown | 3
+upsc toppers strategy booklist and timetables | 2
+answer writing structure introductions conclusions | 2
+upsc current affairs monthly compilation | 2
+indian art culture heritage architecture | 1
+ethics case studies integrity aptitude | 2
+map based geography and polity questions | 1
+
+# --- More software engineering ---
+transformers attention diffusion models explained | 3
+llm fine tuning evals prompt engineering | 3
+local llms ollama llama.cpp quantization | 2
+sql postgres indexing query optimisation | 2
+docker kubernetes deployment devops | 2
+python testing pytest clean code refactoring | 2
+git workflows code review engineering culture | 1
+quantum computing and future hardware | 2
+computer networks and internet infrastructure | 1
+
+# --- More fitness ---
+mobility flexibility stretching routines | 2
+indian home cooking meal prep protein budget | 2
+vo2 max cardio heart rate zone training | 2
+injury prevention joint health form cues | 2
+sleep science circadian rhythm | 2
+
+# --- More productivity and mind ---
+spaced repetition anki memory systems | 2
+journaling reflection self awareness | 2
+digital minimalism phone distraction focus | 2
+stoicism philosophy for daily life | 2
+time blocking weekly reviews systems | 2
+
+# --- More curiosity ---
+isro space exploration astronomy | 2
+biotech genetics longevity research | 2
+energy transition climate technology | 2
+linguistics language learning | 1
+architecture design and cities | 1
+chess strategy and thinking | 1
