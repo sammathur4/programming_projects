@@ -10,6 +10,8 @@ import yt_dlp
 DOWNLOAD_DIR = Path.home() / "Videos" / "YouTube"
 ARCHIVE_FILE = DOWNLOAD_DIR / "downloaded.txt"
 SLEEP_SECONDS = 5
+# Skip marathon videos: they crawl over HLS and block the whole queue
+MAX_DURATION_SECONDS = 6 * 60 * 60
 
 # Date filter: last week to last 3 years (2024, 2025, 2026)
 NOW = datetime.now()
@@ -63,6 +65,8 @@ def base_options():
         "nopart": False,
         # Retry temporary failures
         "retries": 3,
+        # Don't hang forever on a dead connection
+        "socket_timeout": 30,
         "fragment_retries": 5,
         "file_access_retries": 3,
         # Preserve archive tracking
@@ -255,6 +259,19 @@ def download_playlist(playlist_url):
             video_id = entry.get("id")
             title = entry.get("title") or "Unknown title"
 
+            duration = entry.get("duration") or 0
+            if duration > MAX_DURATION_SECONDS:
+                filtered_count += 1
+                processed += 1
+                show_status(
+                    position,
+                    total,
+                    title,
+                    f"FILTERED - Too long ({duration / 3600:.1f}h)",
+                )
+                show_summary(total, processed, filtered_count)
+                continue
+
             if not video_id:
                 stats["failed"] += 1
                 processed += 1
@@ -381,10 +398,8 @@ def download_playlist(playlist_url):
 if __name__ == "__main__":
     playlists = [
         {
-            "name": "[] 01 UPSC Sociology PYQs",
-            "url": (
-               "https://www.youtube.com/playlist?list=PLdenzm5w9djjan5I7KYtPfrsNJyMNr2J_"
-            ),
+            "name": "1_affirm_2026",
+            "url": "https://www.youtube.com/playlist?list=PLdenzm5w9djiqWlWn3OlYMORX1rLiymZO",
         }
     ]
 

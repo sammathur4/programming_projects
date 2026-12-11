@@ -174,13 +174,8 @@ if __name__ == "__main__":
         print("YOUTUBE SINGLE-VIDEO DOWNLOADER")
         print("=" * 65)
         url = [
-           "https://youtu.be/8gYaxFcGt0U",
-           "https://youtu.be/_1aHM7N8THY",
-           "https://youtu.be/YkqdkWh8tmg",
-           "https://www.youtube.com/watch?v=-mdaxIJD8b4&list=WL&index=98",
-           "https://www.youtube.com/watch?v=PUXu6YJ9TxY&list=WL&index=8",
-           "https://www.youtube.com/watch?v=YBnW7UWdajw&list=WL&index=15"
-           
+          "https://youtu.be/HupCgy5T58w",
+          "https://youtu.be/-mUoM-sSzkc",
         ]
 
         if not url:

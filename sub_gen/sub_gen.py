@@ -62,13 +62,14 @@ def split_sentences(content: str) -> list[str]:
         stripped = line.strip()
         if not stripped or stripped.startswith("#"):
             continue
-        cleaned_lines.append(stripped)
+        stripped = re.sub(r"^[^\w\"'“‘(]+", "", stripped).strip()
+        if stripped:
+            cleaned_lines.append(stripped)
     content = " ".join(cleaned_lines)
     content = re.sub(r"\s+", " ", content).strip()
     if not content:
         return []
-    # Split after sentence-ending punctuation when the next sentence begins.
-    sentences = re.split(r'(?<=[.!?])\s+(?=[\\"“‘(]*[A-Z0-9])', content)
+    sentences = re.split(r'(?<=[.!?])\s+', content)
     return [sentence.strip() for sentence in sentences if sentence.strip()]
 
 

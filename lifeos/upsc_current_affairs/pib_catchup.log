@@ -1,0 +1,69 @@
+PIB forward scan 2337326..2342325 window 2026-11-16..2026-11-30
+PIB saved 25 prid=2337455 date=2026-11-17
+PIB saved 50 prid=2337590 date=2026-11-17
+PIB saved 75 prid=2337720 date=2026-11-18
+PIB saved 100 prid=2337861 date=2026-11-18
+PIB saved 125 prid=2337979 date=2026-11-18
+PIB saved 150 prid=2338081 date=2026-11-18
+PIB saved 175 prid=2338202 date=2026-11-18
+PIB saved 200 prid=2338349 date=2026-11-19
+PIB saved 225 prid=2338526 date=2026-11-19
+PIB saved 250 prid=2338644 date=2026-11-19
+PIB saved 275 prid=2338757 date=2026-11-19
+PIB saved 300 prid=2338929 date=2026-11-20
+PIB saved 325 prid=2339037 date=2026-11-20
+PIB saved 350 prid=2339180 date=2026-11-20
+PIB saved 375 prid=2339297 date=2026-11-20
+PIB saved 400 prid=2339441 date=2026-11-21
+PIB saved 425 prid=2339546 date=2026-11-21
+PIB 2339655: ERR HTTPSConnectionPool(host='www.pib.gov.in', port=443): Read timed out. (read timeout=30)
+PIB 2339656: ERR HTTPSConnectionPool(host='www.pib.gov.in', port=443): Read timed out. (read timeout=30)
+PIB 2339657: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Read timed out. (read timeout=30)
+PIB 2339658: ERR HTTPSConnectionPool(host='www.pib.gov.in', port=443): Read timed out.
+PIB 2339659: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Read timed out. (read timeout=30)
+PIB 2339660: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Read timed out. (read timeout=30)
+PIB 2339662: ERR HTTPSConnectionPool(host='www.pib.gov.in', port=443): Read timed out.
+PIB 2339663: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /PressReleasePage.aspx?PRID=2339663 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7b99a57c4aa0>: Failed to resolve 'pib.gov.in' ([Errno -2] Name or service not known)"))
+PIB 2339686: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /PressReleasePage.aspx?PRID=2339686 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7b99a57c7e60>, 'Connection to pib.gov.in timed out. (connect timeout=30)'))
+PIB 2339687: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /PressReleasePage.aspx?PRID=2339687 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7b99a4e88140>: Failed to resolve 'pib.gov.in' ([Errno -2] Name or service not known)"))
+PIB 2339688: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /PressReleasePage.aspx?PRID=2339688 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7b99a4e8b680>: Failed to resolve 'pib.gov.in' ([Errno -2] Name or service not known)"))
+PIB 2339729: ERR HTTPSConnectionPool(host='www.pib.gov.in', port=443): Read timed out. (read timeout=30)
+PIB 2339730: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /PressReleasePage.aspx?PRID=2339730 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7b99a5dc9760>: Failed to resolve 'pib.gov.in' ([Errno -2] Name or service not known)"))
+PIB 2339731: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /PressReleasePage.aspx?PRID=2339731 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7b99a5dc9b80>: Failed to resolve 'pib.gov.in' ([Errno -2] Name or service not known)"))
+PIB saved 450 prid=2339736 date=2026-11-21
+PIB 2339776: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /PressReleasePage.aspx?PRID=2339776 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7b99a5dc85c0>: Failed to resolve 'pib.gov.in' ([Errno -2] Name or service not known)"))
+PIB 2339845: ERR ("Connection broken: InvalidChunkLength(got length b'', 0 bytes read)", InvalidChunkLength(got length b'', 0 bytes read))
+PIB 2339846: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /PressReleasePage.aspx?PRID=2339846 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+PIB 2339915: ERR HTTPSConnectionPool(host='www.pib.gov.in', port=443): Read timed out.
+PIB 2339916: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /PressReleasePage.aspx?PRID=2339916 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7b99a4e4b140>: Failed to resolve 'pib.gov.in' ([Errno -2] Name or service not known)"))
+PIB 2339917: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /PressReleasePage.aspx?PRID=2339917 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7b99a4e4af60>: Failed to resolve 'pib.gov.in' ([Errno -2] Name or service not known)"))
+PIB 2339949: ERR HTTPSConnectionPool(host='www.pib.gov.in', port=443): Read timed out. (read timeout=30)
+PIB saved 475 prid=2339965 date=2026-11-22
+PIB saved 500 prid=2340116 date=2026-11-22
+PIB saved 525 prid=2340303 date=2026-11-23
+PIB saved 550 prid=2340452 date=2026-11-20
+PIB saved 575 prid=2340597 date=2026-11-23
+PIB saved 600 prid=2340841 date=2026-11-24
+PIB 2340974: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /PressReleasePage.aspx?PRID=2340974 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7b99a5ba2d20>: Failed to resolve 'pib.gov.in' ([Errno -2] Name or service not known)"))
+PIB saved 625 prid=2341022 date=2026-11-24
+PIB saved 650 prid=2341160 date=2026-11-25
+PIB saved 675 prid=2341216 date=2026-11-25
+PIB saved 700 prid=2341423 date=2026-11-25
+PIB saved 725 prid=2341562 date=2026-11-25
+PIB 2341761: ERR HTTPSConnectionPool(host='pib.gov.in', port=443): Read timed out. (read timeout=30)
+PIB saved 750 prid=2341791 date=2026-11-26
+PIB saved 775 prid=2341937 date=2026-11-26
+PIB saved 800 prid=2342088 date=2026-11-26
+PIB saved 825 prid=2342192 date=2026-11-26
+PIB wrote /home/saksham/Desktop/upsc/09_Current_Affairs/PIB (2023-2027)/2026/11/17 November 2026 - PIB.md (77 items)
+PIB wrote /home/saksham/Desktop/upsc/09_Current_Affairs/PIB (2023-2027)/2026/11/16 November 2026 - PIB.md (2 items)
+PIB wrote /home/saksham/Desktop/upsc/09_Current_Affairs/PIB (2023-2027)/2026/11/18 November 2026 - PIB.md (104 items)
+PIB wrote /home/saksham/Desktop/upsc/09_Current_Affairs/PIB (2023-2027)/2026/11/19 November 2026 - PIB.md (104 items)
+PIB wrote /home/saksham/Desktop/upsc/09_Current_Affairs/PIB (2023-2027)/2026/11/20 November 2026 - PIB.md (114 items)
+PIB wrote /home/saksham/Desktop/upsc/09_Current_Affairs/PIB (2023-2027)/2026/11/21 November 2026 - PIB.md (69 items)
+PIB wrote /home/saksham/Desktop/upsc/09_Current_Affairs/PIB (2023-2027)/2026/11/22 November 2026 - PIB.md (43 items)
+PIB wrote /home/saksham/Desktop/upsc/09_Current_Affairs/PIB (2023-2027)/2026/11/23 November 2026 - PIB.md (68 items)
+PIB wrote /home/saksham/Desktop/upsc/09_Current_Affairs/PIB (2023-2027)/2026/11/24 November 2026 - PIB.md (52 items)
+PIB wrote /home/saksham/Desktop/upsc/09_Current_Affairs/PIB (2023-2027)/2026/11/25 November 2026 - PIB.md (101 items)
+PIB wrote /home/saksham/Desktop/upsc/09_Current_Affairs/PIB (2023-2027)/2026/11/26 November 2026 - PIB.md (112 items)
+PIB done saved=846 max_prid=2342325

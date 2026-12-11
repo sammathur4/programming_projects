@@ -341,8 +341,24 @@ def http_get(url: str, timeout: int = 20, headers: dict[str, str] | None = None)
         return response.read()
 
 
+def is_image_file(path: Path) -> bool:
+    try:
+        head = path.read_bytes()[:12]
+    except OSError:
+        return False
+    return is_image_bytes(head)
+
+
+def is_image_bytes(data: bytes) -> bool:
+    return (
+        data.startswith(b"\xff\xd8\xff")
+        or data.startswith(b"\x89PNG\r\n\x1a\n")
+        or (data.startswith(b"RIFF") and data[8:12] == b"WEBP")
+    )
+
+
 def save_image(data: bytes, destination: Path) -> bool:
-    if len(data) < 8_000:
+    if len(data) < 8_000 or not is_image_bytes(data):
         return False
     destination.write_bytes(data)
     return True
@@ -440,7 +456,7 @@ def ensure_images(
 
     for query in queries[:2]:
         tag = md5_hex(f"{query}|{orientation}")[:10]
-        cached = sorted(destination_dir.glob(f"{tag}_*.jpg"))
+        cached = sorted(p for p in destination_dir.glob(f"{tag}_*.jpg") if is_image_file(p))
         if len(cached) >= count:
             return cached[:count]
 
@@ -877,7 +893,12 @@ def build_module_video(
     width, height = args.width, args.height
     command = ["ffmpeg", "-hide_banner", "-y", "-loglevel", "error", "-nostdin"]
     for image in images:
-        command += ["-loop", "1", "-t", f"{clip_duration:.6f}", "-i", str(image)]
+        if args.ken_burns:
+            # zoompan generates `d` frames from one still; looping the input
+            # first makes it generate d frames per input frame (minutes per clip).
+            command += ["-i", str(image)]
+        else:
+            command += ["-loop", "1", "-t", f"{clip_duration:.6f}", "-i", str(image)]
 
     filters: list[str] = []
     for i in range(n):

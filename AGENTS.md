@@ -45,4 +45,4 @@ blog posts, docs, READMEs, reports, PRDs, emails, notes. Load it before writing:
 ## Current deliverables
 
 - UPSC UI/UX PRD: `upsc_app/strategy/PRD.md`
-- Local YouTube recommender: `side_projects/yt_rec/`
+- Local YouTube recommender: `lifeos/`

@@ -69,3 +69,5 @@ upsc_app/backend/db.sqlite3.bak-*
 /files.txt
 upsc_app/notes/
 upsc_app/notes/SOCIOLOGY_OPTIONAL_Final_Notes
+# supervisor runtime
+.supervise/
